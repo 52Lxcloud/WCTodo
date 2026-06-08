@@ -1,0 +1,9 @@
+Package: com.lxcloud.wctodo
+Name: WCTodo
+Version: 1.0-1
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, firmware (>= 14.0)
+Description: 强开微信聊天待办
+Author: 凉心
+Maintainer: 凉心
+Section: Tweaks
